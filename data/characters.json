@@ -1,0 +1,362 @@
+[
+  {
+    "id": "barbarian",
+    "name": "Barbarian",
+    "nameAr": "البربري",
+    "rarity": "common",
+    "description": "A fearless warrior who charges into battle with raw strength and courage.",
+    "descriptionAr": "محارب شجاع يندفع إلى المعركة بقوة وشجاعة خارقة.",
+    "role": "Attacker",
+    "roleAr": "مهاجم",
+    "skills": [
+      {
+        "name": "Mega Rage",
+        "nameAr": "غضب هائل",
+        "description": "When enraged, increases attack speed and damage significantly.",
+        "descriptionAr": "عندما يغضب، تزداد سرعة هجومه وقوته بشكل كبير."
+      },
+      {
+        "name": "Battle Cry",
+        "nameAr": "صرخة المعركة",
+        "description": "Rallies nearby allies, boosting their morale and stats.",
+        "descriptionAr": "يحشد الحلفاء القريبين، مما يعزز معنوياتهم وإحصائياتهم."
+      }
+    ],
+    "stats": {
+      "health": "High",
+      "damage": "High",
+      "speed": "Medium"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/barbarian.png"
+  },
+  {
+    "id": "shelly",
+    "name": "Shelly",
+    "nameAr": "شيلي",
+    "rarity": "common",
+    "description": "A tough fighter with a shotgun who excels at close-range combat.",
+    "descriptionAr": "مقاتلة قوية ببندقية صيد تتفوق في القتال القريب.",
+    "role": "Defender",
+    "roleAr": "مدافع",
+    "skills": [
+      {
+        "name": "Shell Shock",
+        "nameAr": "صدمة القذيفة",
+        "description": "Her super fires a powerful blast that knocks back enemies.",
+        "descriptionAr": "قدرتها الخاصة تطلق انفجارًا قويًا يدفع الأعداء للخلف."
+      },
+      {
+        "name": "Close Combat",
+        "nameAr": "قتال قريب",
+        "description": "Deals massive damage at close range.",
+        "descriptionAr": "تلحق ضررًا هائلاً عن قرب."
+      }
+    ],
+    "stats": {
+      "health": "Medium",
+      "damage": "Very High",
+      "speed": "Medium"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/shelly.png"
+  },
+  {
+    "id": "el-primo",
+    "name": "El Primo",
+    "nameAr": "إل بريمو",
+    "rarity": "rare",
+    "description": "A wrestling champion who uses his fists to dominate the battlefield.",
+    "descriptionAr": "بطل مصارعة يستخدم قبضتيه للسيطرة على ساحة المعركة.",
+    "role": "Tank",
+    "roleAr": "دبابة",
+    "skills": [
+      {
+        "name": "Flying Elbow Drop",
+        "nameAr": "كوع الطيران",
+        "description": "Leaps high into the air and crashes down on enemies.",
+        "descriptionAr": "يقفز عاليًا في الهواء ويهبط على الأعداء."
+      },
+      {
+        "name": "Super Strength",
+        "nameAr": "قوة خارقة",
+        "description": "His melee attacks deal devastating damage.",
+        "descriptionAr": "هجماته القريبة تلحق ضررًا مدمرًا."
+      }
+    ],
+    "stats": {
+      "health": "Very High",
+      "damage": "High",
+      "speed": "Medium"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/elprimo.png"
+  },
+  {
+    "id": "colt",
+    "name": "Colt",
+    "nameAr": "كولت",
+    "rarity": "common",
+    "description": "A confident sharpshooter with dual pistols for rapid fire attacks.",
+    "descriptionAr": "قناص واثق بمسدسين مزدوجين لهجمات سريعة.",
+    "role": "Attacker",
+    "roleAr": "مهاجم",
+    "skills": [
+      {
+        "name": "Bullet Storm",
+        "nameAr": "عاصفة الرصاص",
+        "description": "Fires a barrage of bullets in a straight line.",
+        "descriptionAr": "يطلق وابلاً من الرصاص في خط مستقيم."
+      },
+      {
+        "name": "Quick Draw",
+        "nameAr": "السحب السريع",
+        "description": "Fast reload speed and high accuracy.",
+        "descriptionAr": "سرعة إعادة تحميل سريعة ودقة عالية."
+      }
+    ],
+    "stats": {
+      "health": "Medium",
+      "damage": "High",
+      "speed": "High"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/colt.png"
+  },
+  {
+    "id": "archer",
+    "name": "Archer",
+    "nameAr": "الرامي",
+    "rarity": "common",
+    "description": "A precise ranged attacker who strikes from a distance.",
+    "descriptionAr": "مهاجم بعيد المدى دقيق يضرب من مسافة بعيدة.",
+    "role": "Ranged",
+    "roleAr": "بعيد المدى",
+    "skills": [
+      {
+        "name": "Arrow Rain",
+        "nameAr": "مطر الأسهم",
+        "description": "Shoots multiple arrows that rain down on enemies.",
+        "descriptionAr": "يطلق عدة أسهم تمطر على الأعداء."
+      },
+      {
+        "name": "Precision Shot",
+        "nameAr": "رمية دقيقة",
+        "description": "High accuracy and range for picking off targets.",
+        "descriptionAr": "دقة ومدى عاليان لاستهداف الأعداء."
+      }
+    ],
+    "stats": {
+      "health": "Low",
+      "damage": "Medium",
+      "speed": "Medium"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/archer.png"
+  },
+  {
+    "id": "witch",
+    "name": "Witch",
+    "nameAr": "الساحرة",
+    "rarity": "epic",
+    "description": "A magical character who summons creatures to fight for her.",
+    "descriptionAr": "شخصية سحرية تستدعي مخلوقات للقتال من أجلها.",
+    "role": "Summoner",
+    "roleAr": "مستدعي",
+    "skills": [
+      {
+        "name": "Skeleton Army",
+        "nameAr": "جيش الهياكل العظمية",
+        "description": "Summons skeletons to overwhelm enemies.",
+        "descriptionAr": "تستدعي هياكل عظمية لإغراق الأعداء."
+      },
+      {
+        "name": "Dark Magic",
+        "nameAr": "السحر المظلم",
+        "description": "Casts spells that deal area damage.",
+        "descriptionAr": "تلقي تعاويذ تلحق ضررًا بالمنطقة."
+      }
+    ],
+    "stats": {
+      "health": "Medium",
+      "damage": "Medium",
+      "speed": "Low"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/witch.png"
+  },
+  {
+    "id": "nita",
+    "name": "Nita",
+    "nameAr": "نيتا",
+    "rarity": "rare",
+    "description": "A bear lover who fights alongside her trusty companion.",
+    "descriptionAr": "محبة للدببة تقاتل إلى جانب رفيقها الموثوق.",
+    "role": "Support",
+    "roleAr": "دعم",
+    "skills": [
+      {
+        "name": "Bear Companion",
+        "nameAr": "رفيق الدب",
+        "description": "Summons a powerful bear to fight alongside her.",
+        "descriptionAr": "تستدعي دبًا قويًا للقتال إلى جانبها."
+      },
+      {
+        "name": "Shock Wave",
+        "nameAr": "موجة الصدمة",
+        "description": "Releases a wave that damages multiple enemies.",
+        "descriptionAr": "تطلق موجة تضر عدة أعداء."
+      }
+    ],
+    "stats": {
+      "health": "Medium",
+      "damage": "Medium",
+      "speed": "Medium"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/nita.png"
+  },
+  {
+    "id": "hog-rider",
+    "name": "Hog Rider",
+    "nameAr": "راكب الخنزير",
+    "rarity": "rare",
+    "description": "A fast-moving warrior who charges into battle on his hog.",
+    "descriptionAr": "محارب سريع الحركة يندفع إلى المعركة على خنزيره.",
+    "role": "Speedster",
+    "roleAr": "سريع",
+    "skills": [
+      {
+        "name": "Hog Rush",
+        "nameAr": "اندفاعة الخنزير",
+        "description": "Charges forward at high speed, dealing damage to enemies in the path.",
+        "descriptionAr": "يندفع للأمام بسرعة عالية، مسببًا ضررًا للأعداء في الطريق."
+      },
+      {
+        "name": "Hammer Swing",
+        "nameAr": "أرجوحة المطرقة",
+        "description": "Swings his hammer for devastating melee attacks.",
+        "descriptionAr": "يرجح مطرقته لهجمات قريبة مدمرة."
+      }
+    ],
+    "stats": {
+      "health": "High",
+      "damage": "High",
+      "speed": "Very High"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/hogrider.png"
+  },
+  {
+    "id": "mortis",
+    "name": "Mortis",
+    "nameAr": "مورتيس",
+    "rarity": "epic",
+    "description": "A vampire who dashes around the battlefield with deadly strikes.",
+    "descriptionAr": "مصاص دماء ينطلق حول ساحة المعركة بضربات قاتلة.",
+    "role": "Assassin",
+    "roleAr": "قاتل",
+    "skills": [
+      {
+        "name": "Dash Attack",
+        "nameAr": "هجوم الاندفاع",
+        "description": "Dashes forward and strikes enemies with his shovel.",
+        "descriptionAr": "يندفع للأمام ويضرب الأعداء بمجرفته."
+      },
+      {
+        "name": "Life Steal",
+        "nameAr": "سرقة الحياة",
+        "description": "Heals himself by defeating enemies.",
+        "descriptionAr": "يشفي نفسه بهزيمة الأعداء."
+      }
+    ],
+    "stats": {
+      "health": "Medium",
+      "damage": "Medium",
+      "speed": "Very High"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/mortis.png"
+  },
+  {
+    "id": "dynamike",
+    "name": "Dynamike",
+    "nameAr": "دينامايك",
+    "rarity": "rare",
+    "description": "An explosive expert who lobs dynamite at his enemies.",
+    "descriptionAr": "خبير متفجرات يرمي الديناميت على أعدائه.",
+    "role": "Demolition",
+    "roleAr": "هدم",
+    "skills": [
+      {
+        "name": "TNT Toss",
+        "nameAr": "رمي TNT",
+        "description": "Throws dynamite that explodes dealing area damage.",
+        "descriptionAr": "يرمي الديناميت الذي ينفجر مسببًا ضررًا بالمنطقة."
+      },
+      {
+        "name": "Big Barrel",
+        "nameAr": "البرميل الكبير",
+        "description": "His super creates a massive explosion.",
+        "descriptionAr": "قدرته الخاصة تخلق انفجارًا هائلاً."
+      }
+    ],
+    "stats": {
+      "health": "Low",
+      "damage": "Very High",
+      "speed": "Medium"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/dynamike.png"
+  },
+  {
+    "id": "max",
+    "name": "Max",
+    "nameAr": "ماكس",
+    "rarity": "epic",
+    "description": "An energetic fighter who boosts her team's speed.",
+    "descriptionAr": "مقاتلة نشيطة تعزز سرعة فريقها.",
+    "role": "Support",
+    "roleAr": "دعم",
+    "skills": [
+      {
+        "name": "Speed Boost",
+        "nameAr": "تعزيز السرعة",
+        "description": "Increases movement and attack speed for nearby allies.",
+        "descriptionAr": "يزيد من سرعة الحركة والهجوم للحلفاء القريبين."
+      },
+      {
+        "name": "Rapid Fire",
+        "nameAr": "إطلاق نار سريع",
+        "description": "Shoots multiple projectiles quickly.",
+        "descriptionAr": "تطلق عدة قذائف بسرعة."
+      }
+    ],
+    "stats": {
+      "health": "Low",
+      "damage": "Medium",
+      "speed": "Very High"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/max.png"
+  },
+  {
+    "id": "bo",
+    "name": "Bo",
+    "nameAr": "بو",
+    "rarity": "rare",
+    "description": "A tactical archer who sets traps for his enemies.",
+    "descriptionAr": "رامي تكتيكي ينصب الفخاخ لأعدائه.",
+    "role": "Trapper",
+    "roleAr": "صائد",
+    "skills": [
+      {
+        "name": "Mine Field",
+        "nameAr": "حقل الألغام",
+        "description": "Places explosive mines that detonate when enemies approach.",
+        "descriptionAr": "يضع ألغام متفجرة تنفجر عندما يقترب الأعداء."
+      },
+      {
+        "name": "Triple Arrow",
+        "nameAr": "السهم الثلاثي",
+        "description": "Fires three arrows in a spread pattern.",
+        "descriptionAr": "يطلق ثلاثة أسهم في نمط منتشر."
+      }
+    ],
+    "stats": {
+      "health": "Medium",
+      "damage": "Medium",
+      "speed": "Medium"
+    },
+    "image": "https://cdn.supercell.com/supercell.com/1c6ddb7b8a550c2d91c1b1c57eebe25e/squadbusters/characters/bo.png"
+  }
+]
